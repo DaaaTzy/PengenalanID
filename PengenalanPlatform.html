@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Pengguna</title>
+    <!-- Menyertakan Font Awesome untuk ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            flex-wrap: wrap;
+        }
+
+        .foto {
+            flex: 1;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .foto img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid #ccc;
+        }
+
+        .identitas {
+            flex: 2;
+            padding: 20px;
+        }
+
+        .identitas h2 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .info {
+            margin-top: 15px;
+        }
+
+        .info p {
+            margin: 8px 0;
+            font-size: 16px;
+        }
+
+        /* Media sosial section */
+        .media-sosial {
+            margin-top: 20px;
+        }
+
+        .media-sosial h3 {
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .buttons a {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 15px;
+            text-decoration: none;
+            color: #fff;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+            transition: background-color 0.3s;
+        }
+
+        /* Warna tombol berdasarkan media sosial */
+        .telegram { background-color: #0088cc; }
+        .telegram:hover { background-color: #006699; }
+
+        .whatsapp { background-color: #25D366; }
+        .whatsapp:hover { background-color: #1DA851; }
+
+        /* Tambahan untuk Instagram */
+        .instagram { background-color: #E1306C; }
+        .instagram:hover { background-color: #C1355C; }
+
+        /* Responsive adjustments */
+        @media(max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+            .foto, .identitas {
+                flex: none;
+                width: 100%;
+                text-align: center;
+            }
+            .foto img {
+                width: 150px;
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="foto">
+            <img src="https://i.top4top.io/p_3554jaeph0.jpg" alt="Foto Profil" />
+        </div>
+        <div class="identitas">
+            <h2>Profil Saya</h2>
+            <div class="info">
+                <p><strong>Nama:</strong> M.GONIUM FIRDAUS</p>
+                <p><strong>Umur:</strong> 18 tahun</p>
+                <p><strong>Nama Sekolah:</strong> SMK MUHAMADIYAH 6 ROGOJAMPI</p>
+                <p><strong>Bidang Teknik:</strong> TEKNIK KENDARAAN RINGAN</p>
+                <p><strong>Hobi:</strong> CyberSecurity , game , olahraga </p>
+            </div>
+            <!-- Bagian media sosial -->
+            <div class="media-sosial">
+                <h3>Temukan Saya di Media Sosial</h3>
+                <div class="buttons">
+                    <a href="#" class="telegram"><i class="fab fa-telegram-plane"></i> Telegram</a>
+                    <a href="#" class="whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    <a href="#" class="instagram"><i class="fab fa-instagram"></i> Instagram</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
